@@ -18,3 +18,6 @@ function App() {
 }
 
 export default App;
+
+const unusedVar = 1;
+if (unusedVar = 2) {}
